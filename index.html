@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!--<meta name="viewport" content="width=device-width, initial-scale=1.0" />-->
         <title>Bingo Card</title>
         <style>
             body {
@@ -18,7 +18,7 @@
                 grid-template-columns: repeat(5, 1fr);
                 gap: 0;
                 border: 3px solid #333;
-                margin: 1%;
+                margin: 5px;
             }
             .bingo-cell {
                 aspect-ratio: 1;
@@ -29,8 +29,8 @@
                 border: 1px solid #666;
                 cursor: pointer;
                 transition: background-color 0.3s;
-                font-size: 1rem;
-                padding: 0.5rem;
+                font-size: 16px;
+                padding: 4px;
                 background: white;
             }
             .bingo-cell.marked {
@@ -38,8 +38,23 @@
                 color: white;
             }
             h2  {
-                font-size: 2rem;
+                font-size: 32px;
                 text-align: center;
+            }
+            @media (max-width: 790px) {
+            .bingo-cell {
+                font-size: 14px;
+            }
+            }
+            @media (max-width: 700px) {
+            .bingo-cell {
+                font-size: 12px;
+            }
+            }
+            @media (max-width: 610px) {
+            .bingo-cell {
+                font-size: 10px;
+            }
             }
         </style>
     </head>
