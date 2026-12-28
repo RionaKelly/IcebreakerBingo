@@ -25,6 +25,7 @@
                 gap: 0;
                 border: 3px solid #333;
                 margin: 5px;
+                max-width: 150%;
             }
             .bingo-cell {
                 aspect-ratio: 1;
@@ -54,19 +55,20 @@
         <div class="bingo-card" id="bingoCard"></div>
         <div class="button-div">
         <p>Here are a bunch of buttons to make the text bigger in case it doesn't fit or you can't read it</p>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "10px")';>Very Small Font</button>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "12px")';>Small Font</button>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "14px")';>Smallish Font</button>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "16px")';>Normal Font</button>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "18px")';>Bigger Font</button>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "22px")';>Even Bigger Font</button>
-        <button onclick='document.documentElement.style.setProperty("--fontSize", "28px")';>Too Big Font</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "6px")';>Tiny</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "8px")';>Very Small</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "10px")';>Small</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "12px")';>Smallish</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "14px")';>Normal</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "16px")';>Bigger</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "18px")';>Even Bigger</button>
+        <button onclick='document.documentElement.style.setProperty("--fontSize", "22px")';>Too Big</button>
         </div>
         <script>
             // Define your bingo items here
             const bingoItems = [
                 "HAS BEEN BANNED FROM A COUNTRY",
-                "LIVES IN A DIFFERENT PROVINCE THAN YOU",
+                "LIVES OVER AN HOUR AWAY",
                 "HAS BROKEN AT LEAST 2+ BONES",
                 "HAS THE SAME FAVOURITE COLOUR AS YOU",
                 "IS STRAIGHT",
@@ -80,8 +82,8 @@
                 "GOES TO CONVENTIONS",
                 "LIVES IN PORTLAOISE :(",
                 "HAS HAD A REAL JOB",
-                "HAS THE OPPOSITE VIEWPOINT AS YOU IN THE LIONS VS POKÉMON",
-                "HAS A PET (THEY MUST SHOW YOU A PHOTO)",
+                "THINKS THE LIONS WOULD WIN",
+                "HAS A PET (MUST SHOW YOU A PHOTO)",
                 "CAN DO A BACKFLIP",
                 "HAS A TATTOO",
                 "IS NAMED CHANTAL HOLLAND",
@@ -93,8 +95,8 @@
                 "ISN'T DRINKING TONIGHT",
                 "HAS 4+ PIERCINGS",
                 "BROUGHT FOOD/SNACKS TONIGHT",
-                "WHO ARRIVED LATE TONIGHT",
-                "HAS AT LEAST 3 LETTERS IN COMMON WITH YOUR NAME"
+                "ARRIVED LATE TONIGHT",
+                "HAS DONE A SHOT TONIGHT"
             ];
 
             function shuffle(array) {
@@ -113,7 +115,6 @@
                 const shuffled = shuffle(bingoItems);
                 const selected = shuffled.slice(0, 24);
 
-                // Create 5x5 grid with FREE in the middle (index 12)
                 for (let i = 0; i < 25; i++) {
                     const cell = document.createElement("div");
                     cell.className = "bingo-cell";
