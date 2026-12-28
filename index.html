@@ -7,6 +7,7 @@
         <style>
             :root {
             --fontSize: 14px;
+            --fontWeight: normal;
             }
             body {
                 font-family: Arial, sans-serif;
@@ -37,6 +38,7 @@
                 cursor: pointer;
                 transition: background-color 0.3s;
                 font-size: var(--fontSize);
+                font-weight: var(--fontWeight);
                 padding: 4px;
                 background: white;
             }
@@ -63,6 +65,10 @@
         <button onclick='document.documentElement.style.setProperty("--fontSize", "16px")';>Bigger</button>
         <button onclick='document.documentElement.style.setProperty("--fontSize", "18px")';>Even Bigger</button>
         <button onclick='document.documentElement.style.setProperty("--fontSize", "22px")';>Too Big</button>
+        <br>
+        <br>
+        <button onclick='document.documentElement.style.setProperty("--fontWeight", "normal")';>Normal Text</button>
+        <button onclick='document.documentElement.style.setProperty("--fontWeight", "bold")';>Bold Text</button>
         </div>
         <script>
             // Define your bingo items here
