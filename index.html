@@ -13,18 +13,12 @@
                 margin: 1.4rem;
                 background: #764ba7;
             }
-            .container {
-                background: white;
-                padding: 2rem;
-                border-radius: 1rem;
-                box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-            }
             .bingo-card {
                 display: grid;
                 grid-template-columns: repeat(5, 1fr);
                 gap: 0;
                 border: 3px solid #333;
-                margin: 1rem 0;
+                margin: 1rem;
             }
             .bingo-cell {
                 aspect-ratio: 1;
@@ -32,13 +26,11 @@
                 align-items: center;
                 justify-content: center;
                 text-align: center;
-                padding: 0.5rem;
                 border: 1px solid #666;
                 cursor: pointer;
                 transition: background-color 0.3s;
                 font-size: 1rem;
                 background: white;
-                min-height: 80px;
             }
             .bingo-cell:hover:not(.free) {
                 background-color: #f0f0f0;
@@ -54,13 +46,13 @@
                 cursor: default;
             }
             h2  {
-                font-size: 1.5rem;
+                font-size: 2rem;
                 text-align: center;
             }
         </style>
     </head>
     <body>
-        <div class="container">
+        <div>
             <h2>Find Someone Who...</h2>
             <div class="bingo-card" id="bingoCard"></div>
         </div>
